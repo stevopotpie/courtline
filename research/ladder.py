@@ -1,5 +1,5 @@
 """Courtline stat ladder v2: likely stats and the chance of clearing each level, adjusted for tonight.
-Usage: python3 -I ladder.py HOOPR_DIR   (edit GAMES, OUT, QUESTIONABLE, PLAYERS below for the night)
+Usage: python3 -I ladder.py HOOPR_DIR [player names...]   (edit GAMES, OUT, QUESTIONABLE below for the night; no names = top 3 scorers per team)
 Adjustments:
 - base: 70% season average + 30% last 5
 - defense: how tonight's opponent treats 20+ ppg scorers (points, PRA), shrunk g/(g+20)
@@ -13,16 +13,16 @@ Adjustments:
 import sys, pandas as pd, numpy as np
 from math import erf, sqrt
 H=sys.argv[1]
-GAMES={'ATL':'MIA','NY':'CHI','TOR':'HOU','LAC':'PHX','UTAH':'GS','MIN':'POR'}
+GAMES={'DEN':'PHI','MEM':'DET','CHA':'BOS','IND':'ATL','BKN':'OKC','ORL':'DAL','LAL':'NO','NY':'MIL','TOR':'SA','SAC':'PHX','MIN':'LAC'}
 GAMES.update({v:k for k,v in list(GAMES.items())})
-OUT={'NY':['Andre Drummond'],'CHI':['Norman Powell','Caleb Wilson'],'ATL':['Jock Landale','CJ McCollum','Asa Newell','Mouhamed Gueye'],
-     'TOR':['Kawhi Leonard','RJ Barrett'],'LAC':['Bradley Beal'],'UTAH':['Lauri Markkanen','Jaren Jackson Jr.','Svi Mykhailiuk'],
-     'GS':['Stephen Curry','Kristaps Porzingis','Jimmy Butler III','Moses Moody'],'MIN':['LaMelo Ball','Anthony Edwards','Donte DiVincenzo','Jaylen Clark'],
-     'POR':['Damian Lillard','Yang Hansen'],'MIA':[],'HOU':[],'PHX':[]}
-QUESTIONABLE={'Giannis Antetokounmpo','Deni Avdija','Josh Hart','Jordan Clarkson','Pelle Larsson','Brandin Podziemski','Robert Williams III'}
-PLAYERS=['Jalen Johnson','Nickeil Alexander-Walker','Bam Adebayo','Giannis Antetokounmpo','Jalen Brunson','Karl-Anthony Towns','Matas Buzelis','Josh Giddey',
- 'Scottie Barnes','Immanuel Quickley','Alperen Sengun','Kevin Durant','Devin Booker','Darius Garland','Keyonte George','Yaxel Lendeborg','Brandin Podziemski',
- 'Deni Avdija','Ayo Dosunmu','Jaden McDaniels']
+OUT={'DEN':['Spencer Jones'],'PHI':['Jaylen Brown','Dean Wade'],'MEM':['Zach Edey','Scotty Pippen Jr.','Cameron Boozer','Jerami Grant','GG Jackson'],
+     'DET':['Jalen Duren'],'CHA':['Dennis Schroder','Kon Knueppel'],'IND':['Tyrese Haliburton'],'ATL':['Jock Landale','CJ McCollum','Asa Newell','Mouhamed Gueye'],
+     'BKN':['Moritz Wagner','Nolan Traore'],'OKC':['Jaylin Williams','Jalen Williams','Chet Holmgren','Cason Wallace'],'ORL':['Paolo Banchero','Jonathan Isaac','Noah Penda'],
+     'DAL':['Dereck Lively II','Marcus Sasser','Caleb Martin'],'NO':['Dejounte Murray'],'NY':['Josh Hart','Jordan Clarkson','Andre Drummond'],
+     'MIL':['Myles Turner','Kasparas Jakucionis'],'TOR':['Kawhi Leonard','RJ Barrett'],'SA':['Stephon Castle','Tobias Harris'],'SAC':['Zach LaVine'],
+     'MIN':['LaMelo Ball','Anthony Edwards','Donte DiVincenzo','Jaylen Clark'],'LAC':['Bradley Beal','Yanic Konan Niederhauser'],'LAL':[],'BOS':[],'PHX':[]}
+QUESTIONABLE={'Cade Cunningham','Kevin Huerter','Christian Braun','Matisse Thybulle','Bennedict Mathurin','Herbert Jones','Yves Missi','Jaime Jaquez Jr.','Julian Champagnie'}
+PLAYERS=sys.argv[2:] or None   # None = top 3 scorers (24+ min) on each team tonight
 STATS=['points','rebounds','assists','pra']
 LV={'points':[10,15,20,25,30,35],'rebounds':[4,6,8,10,12,14],'assists':[2,4,6,8,10],'pra':[20,25,30,35,40,45,50]}
 
@@ -39,6 +39,11 @@ D['p']*=D.g/(D.g+20); D['pr']*=D.g/(D.g+20)
 def played_ids(team,name,frame):
     x=frame[(frame.team_abbreviation==team)&(frame.athlete_display_name==name)&(frame['min']>0)]
     return set(x.game_id)
+if PLAYERS is None:
+    PLAYERS=[]
+    for t in GAMES:
+        x=P[P.team_abbreviation==t]; g=x.groupby('athlete_display_name').agg(n=('points','size'),m=('min','mean'),p=('points','mean'))
+        PLAYERS+=list(g[(g.n>=5)&(g.m>=24)&(~g.index.isin(OUT.get(t,[])))].sort_values('p',ascending=False).head(3).index)
 rows=[]
 for nm in PLAYERS:
     x=P[P.athlete_display_name==nm]
@@ -79,8 +84,24 @@ for nm in PLAYERS:
             emp=(sim>l-0.5).mean(); nor=0.5*(1-erf((l-0.5-proj)/(sd*sqrt(2))))
             pr[l]=(n*emp+10*nor)/(n+10)
         out[c]=(proj,pr)
+        bl=round((0.6*v.mean()+0.4*v.tail(10).mean())*2)/2; bl=bl if bl%1 else bl+0.5   # proxy for the book's main line
+        po=((sim>bl).mean()*n+10*0.5*(1-erf((bl-proj)/(sd*sqrt(2)))))/(n+10)
+        out.setdefault('cand',[]).append((c,bl,po,n))
     out['notes']='; '.join(notes); rows.append(out)
 for r in rows:
     print(f"{r['player']} ({r['team']} vs {r['opp']}) {r['flag']} {r['notes']}")
     for c in STATS:
         proj,pr=r[c]; print(f"   {c[:3]} {proj:5.1f} | "+' '.join(f"{l}+:{p*100:.0f}%" for l,p in pr.items()))
+
+# ---------- candidates: proxy main line (60% season + 40% last 10, to the half point) vs tonight's adjusted chance ----------
+BE=0.54   # about 1.92x on FanDuel Predicts after the fee
+C=[]
+for r in rows:
+    for c,bl,po,n in r['cand']:
+        for side,p in (('over',po),('under',1-po)):
+            adj=(p-BE)*100*n/(n+10)
+            C.append((adj,r['player'],r['team'],r['opp'],c,side,bl,p,r['flag'],r['notes']))
+C.sort(reverse=True)
+print("\nCANDIDATES (proxy main line, break even 54%; real FanDuel price decides the grade)")
+for adj,pl,t,o,c,side,bl,p,fl,no in C[:20]:
+    print(f"{adj:+5.1f}  {pl} ({t} vs {o}) {c} {side} {bl}  p={p*100:.0f}% {fl} {no}")
