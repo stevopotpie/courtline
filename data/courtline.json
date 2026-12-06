@@ -1,7 +1,7 @@
 {
- "built_utc": "2026-12-06T03:30:23.154848+00:00",
+ "built_utc": "2026-12-06T23:21:23.846366+00:00",
  "season_label": "2026\u201327",
- "data_through": "2026-12-04",
+ "data_through": "2026-12-05",
  "latest_pull": "2026-12-06T03:30:04.853562+00:00",
  "snapshots": 42,
  "thresholds": {
@@ -175,9 +175,9 @@
   "lined_games": 7899
  },
  "season": {
-  "graded": 237,
+  "graded": 239,
   "spread_all": {
-   "w": 110,
+   "w": 112,
    "l": 125,
    "p": 2
   },
@@ -187,8 +187,8 @@
    "p": 0
   },
   "total_all": {
-   "w": 106,
-   "l": 128,
+   "w": 107,
+   "l": 129,
    "p": 3
   },
   "total_leans": {
@@ -196,10 +196,10 @@
    "l": 5,
    "p": 0
   },
-  "vegas_miss_margin": 10.92,
-  "model_miss_margin": 10.93,
-  "vegas_miss_total": 14.72,
-  "model_miss_total": 14.79
+  "vegas_miss_margin": 10.94,
+  "model_miss_margin": 10.96,
+  "vegas_miss_total": 14.8,
+  "model_miss_total": 14.87
  },
  "ratings": [
   {
@@ -229,14 +229,14 @@
   {
    "team": "BOS",
    "name": "Boston Celtics",
-   "ortg": 112.7,
-   "drtg": 106.1,
-   "net": 6.6,
-   "pace": 97.8,
-   "games": 22,
-   "wins": 14,
+   "ortg": 113.3,
+   "drtg": 106.2,
+   "net": 7.0,
+   "pace": 97.6,
+   "games": 23,
+   "wins": 15,
    "losses": 8,
-   "last_game": "2026-12-02"
+   "last_game": "2026-12-05"
   },
   {
    "team": "MIN",
@@ -253,26 +253,14 @@
   {
    "team": "DET",
    "name": "Detroit Pistons",
-   "ortg": 112.0,
-   "drtg": 107.0,
-   "net": 5.1,
-   "pace": 98.7,
-   "games": 21,
-   "wins": 14,
-   "losses": 7,
-   "last_game": "2026-12-02"
-  },
-  {
-   "team": "POR",
-   "name": "Portland Trail Blazers",
-   "ortg": 112.5,
-   "drtg": 108.3,
-   "net": 4.2,
-   "pace": 101.3,
+   "ortg": 111.8,
+   "drtg": 107.8,
+   "net": 3.9,
+   "pace": 98.5,
    "games": 22,
-   "wins": 15,
-   "losses": 7,
-   "last_game": "2026-12-03"
+   "wins": 14,
+   "losses": 8,
+   "last_game": "2026-12-05"
   },
   {
    "team": "NY",
@@ -299,6 +287,18 @@
    "last_game": "2026-12-02"
   },
   {
+   "team": "POR",
+   "name": "Portland Trail Blazers",
+   "ortg": 111.5,
+   "drtg": 108.3,
+   "net": 3.1,
+   "pace": 100.8,
+   "games": 23,
+   "wins": 15,
+   "losses": 8,
+   "last_game": "2026-12-05"
+  },
+  {
    "team": "MIA",
    "name": "Miami Heat",
    "ortg": 115.8,
@@ -323,6 +323,18 @@
    "last_game": "2026-12-04"
   },
   {
+   "team": "MEM",
+   "name": "Memphis Grizzlies",
+   "ortg": 113.1,
+   "drtg": 110.9,
+   "net": 2.2,
+   "pace": 99.6,
+   "games": 24,
+   "wins": 16,
+   "losses": 8,
+   "last_game": "2026-12-05"
+  },
+  {
    "team": "OKC",
    "name": "Oklahoma City Thunder",
    "ortg": 113.3,
@@ -332,18 +344,6 @@
    "games": 22,
    "wins": 11,
    "losses": 11,
-   "last_game": "2026-12-02"
-  },
-  {
-   "team": "MEM",
-   "name": "Memphis Grizzlies",
-   "ortg": 113.3,
-   "drtg": 111.9,
-   "net": 1.5,
-   "pace": 100.0,
-   "games": 23,
-   "wins": 15,
-   "losses": 8,
    "last_game": "2026-12-02"
   },
   {
@@ -12392,9 +12392,9 @@
    "away": "BOS",
    "home_name": "Detroit Pistons",
    "away_name": "Boston Celtics",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 103,
+   "away_score": 117,
    "home_rest": 3,
    "away_rest": 3,
    "home_b2b": false,
@@ -12414,7 +12414,15 @@
    "proj_total": 206.0,
    "total_edge": 0.0,
    "total_pick": "over",
-   "over_chance": 0.501
+   "over_chance": 0.501,
+   "spread_grade": {
+    "result": "win",
+    "lean": false
+   },
+   "total_grade": {
+    "result": "win",
+    "lean": false
+   }
   },
   {
    "game_id": 401909453,
@@ -12424,9 +12432,9 @@
    "away": "MEM",
    "home_name": "Portland Trail Blazers",
    "away_name": "Memphis Grizzlies",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 88,
+   "away_score": 102,
    "home_rest": 2,
    "away_rest": 3,
    "home_b2b": false,
@@ -12446,7 +12454,15 @@
    "proj_total": 224.2,
    "total_edge": 0.2,
    "total_pick": "over",
-   "over_chance": 0.504
+   "over_chance": 0.504,
+   "spread_grade": {
+    "result": "win",
+    "lean": false
+   },
+   "total_grade": {
+    "result": "loss",
+    "lean": false
+   }
   },
   {
    "game_id": 401937096,
@@ -12771,40 +12787,48 @@
   {
    "game_id": 401937079,
    "date": "2026-12-08",
-   "tip": "2026-12-08T05:00:00+00:00",
-   "home": "TBD",
-   "away": "TBD",
-   "home_name": "TBD",
-   "away_name": "TBD",
+   "tip": "2026-12-09T00:00:00+00:00",
+   "home": "ATL",
+   "away": "BOS",
+   "home_name": "Atlanta Hawks",
+   "away_name": "Boston Celtics",
    "final": false,
    "home_score": null,
    "away_score": null,
-   "home_rest": 0,
-   "away_rest": 0,
+   "home_rest": 4,
+   "away_rest": 3,
    "home_b2b": false,
    "away_b2b": false,
-   "pulled_utc": null,
-   "books": null,
-   "ml_home": null,
-   "ml_away": null,
-   "home_spread": null,
-   "total": null,
-   "ratings_margin": 2.6,
-   "ratings_total": 222.7
+   "pulled_utc": "2026-12-06T03:30:04.853562+00:00",
+   "books": 2,
+   "ml_home": 167.0,
+   "ml_away": -206.0,
+   "home_spread": 5.5,
+   "total": 208.5,
+   "ratings_margin": -1.3,
+   "ratings_total": 220.0,
+   "proj_margin": -5.6,
+   "spread_edge": -0.1,
+   "spread_pick": "BOS",
+   "home_cover": 0.498,
+   "proj_total": 208.0,
+   "total_edge": -0.5,
+   "total_pick": "under",
+   "over_chance": 0.488
   },
   {
    "game_id": 401937080,
    "date": "2026-12-08",
-   "tip": "2026-12-08T05:00:00+00:00",
-   "home": "TBD",
-   "away": "TBD",
-   "home_name": "TBD",
-   "away_name": "TBD",
+   "tip": "2026-12-09T02:30:00+00:00",
+   "home": "MEM",
+   "away": "SA",
+   "home_name": "Memphis Grizzlies",
+   "away_name": "San Antonio Spurs",
    "final": false,
    "home_score": null,
    "away_score": null,
-   "home_rest": 0,
-   "away_rest": 0,
+   "home_rest": 3,
+   "away_rest": 4,
    "home_b2b": false,
    "away_b2b": false,
    "pulled_utc": null,
@@ -12813,8 +12837,8 @@
    "ml_away": null,
    "home_spread": null,
    "total": null,
-   "ratings_margin": 2.6,
-   "ratings_total": 222.7
+   "ratings_margin": -2.7,
+   "ratings_total": 225.3
   }
  ]
 }
