@@ -1,43 +1,43 @@
 {
- "built_utc": "2026-12-15T13:18:26.208089+00:00",
+ "built_utc": "2026-12-15T16:15:48.621976+00:00",
  "season_label": "2026\u201327",
  "data_through": "2026-12-14",
- "latest_pull": "2026-12-14T10:15:22.508725+00:00",
- "snapshots": 50,
+ "latest_pull": "2026-12-15T16:15:26.149088+00:00",
+ "snapshots": 51,
  "thresholds": {
   "spread": 1.0,
   "total": 1.5
  },
  "model": {
   "spread": {
-   "intercept": -0.08717264786610483,
+   "intercept": -0.0871726478661047,
    "d_net": 0.01520800202817247,
-   "h_b2b": -0.1485239471290181,
-   "a_b2b": 0.1518260536466194,
-   "rest_diff": 0.08425695974929862
+   "h_b2b": -0.14852394712901903,
+   "a_b2b": 0.1518260536466195,
+   "rest_diff": 0.08425695974929844
   },
   "total": {
-   "intercept": 46.776474813432266,
-   "exp_total": -0.05172192359634268,
-   "pace_sum": -0.18139416735880706,
-   "off_sum": -0.08540927547802718,
-   "def_sum": 0.005797029176957101,
-   "h_b2b": 0.0125737795824964,
-   "a_b2b": 0.6245876778441186,
-   "v_total": 0.08719234054756736
+   "intercept": 46.776474813423974,
+   "exp_total": -0.05172192359637893,
+   "pace_sum": -0.1813941673587661,
+   "off_sum": -0.08540927547800879,
+   "def_sum": 0.005797029176975591,
+   "h_b2b": 0.012573779582496586,
+   "a_b2b": 0.6245876778441188,
+   "v_total": 0.08719234054756715
   },
   "ratings_margin": {
-   "intercept": 2.6066064232275954,
-   "d_net": 0.8268657051872982,
-   "h_b2b": -1.7684655406994607,
-   "a_b2b": 2.0727049927996974,
-   "rest_diff": -0.009349399706527813
+   "intercept": 2.606606423227599,
+   "d_net": 0.8268657051872983,
+   "h_b2b": -1.768465540699417,
+   "a_b2b": 2.0727049927996486,
+   "rest_diff": -0.009349399706512723
   },
   "ratings_total": {
    "intercept": -27.237901353352186,
    "exp_total": 1.1268572910921693,
-   "h_b2b": -0.32960444852027215,
-   "a_b2b": 0.3357785253743935
+   "h_b2b": -0.32960444852026777,
+   "a_b2b": 0.3357785253743855
   },
   "sd_margin": 13.54,
   "sd_total": 18.03,
@@ -14559,14 +14559,22 @@
    "away_rest": 2,
    "home_b2b": false,
    "away_b2b": false,
-   "pulled_utc": null,
-   "books": null,
-   "ml_home": null,
-   "ml_away": null,
-   "home_spread": null,
-   "total": null,
+   "pulled_utc": "2026-12-15T16:15:26.149088+00:00",
+   "books": 9,
+   "ml_home": 164.0,
+   "ml_away": -193.0,
+   "home_spread": 4.5,
+   "total": 224.5,
    "ratings_margin": -8.1,
-   "ratings_total": 226.8
+   "ratings_total": 226.8,
+   "proj_margin": -4.7,
+   "spread_edge": -0.2,
+   "spread_pick": "SA",
+   "home_cover": 0.494,
+   "proj_total": 224.8,
+   "total_edge": 0.3,
+   "total_pick": "over",
+   "over_chance": 0.506
   },
   {
    "game_id": 401910116,
@@ -14583,14 +14591,22 @@
    "away_rest": 3,
    "home_b2b": false,
    "away_b2b": false,
-   "pulled_utc": null,
-   "books": null,
-   "ml_home": null,
-   "ml_away": null,
-   "home_spread": null,
-   "total": null,
+   "pulled_utc": "2026-12-15T16:15:26.149088+00:00",
+   "books": 9,
+   "ml_home": 110.0,
+   "ml_away": -130.0,
+   "home_spread": 2.0,
+   "total": 234.5,
    "ratings_margin": 3.7,
-   "ratings_total": 229.1
+   "ratings_total": 229.1,
+   "proj_margin": -2.1,
+   "spread_edge": -0.1,
+   "spread_pick": "DEN",
+   "home_cover": 0.498,
+   "proj_total": 235.3,
+   "total_edge": 0.8,
+   "total_pick": "over",
+   "over_chance": 0.518
   },
   {
    "game_id": 401910117,
