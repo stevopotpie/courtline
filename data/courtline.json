@@ -1,7 +1,7 @@
 {
- "built_utc": "2026-12-16T09:58:06.033631+00:00",
+ "built_utc": "2026-12-16T23:26:17.287105+00:00",
  "season_label": "2026\u201327",
- "data_through": "2026-12-14",
+ "data_through": "2026-12-15",
  "latest_pull": "2026-12-16T09:57:52.859404+00:00",
  "snapshots": 52,
  "thresholds": {
@@ -10,34 +10,34 @@
  },
  "model": {
   "spread": {
-   "intercept": -0.08717264786610483,
-   "d_net": 0.01520800202817247,
-   "h_b2b": -0.1485239471290181,
-   "a_b2b": 0.1518260536466194,
-   "rest_diff": 0.08425695974929862
+   "intercept": -0.08717264786610471,
+   "d_net": 0.015208002028172475,
+   "h_b2b": -0.1485239471290188,
+   "a_b2b": 0.15182605364661939,
+   "rest_diff": 0.08425695974929849
   },
   "total": {
-   "intercept": 46.776474813432266,
-   "exp_total": -0.05172192359634268,
-   "pace_sum": -0.18139416735880706,
-   "off_sum": -0.08540927547802718,
-   "def_sum": 0.005797029176957101,
-   "h_b2b": 0.0125737795824964,
-   "a_b2b": 0.6245876778441186,
-   "v_total": 0.08719234054756736
+   "intercept": 46.77647481342412,
+   "exp_total": -0.05172192359637835,
+   "pace_sum": -0.18139416735876682,
+   "off_sum": -0.08540927547800915,
+   "def_sum": 0.005797029176975236,
+   "h_b2b": 0.012573779582496497,
+   "a_b2b": 0.6245876778441187,
+   "v_total": 0.08719234054756725
   },
   "ratings_margin": {
-   "intercept": 2.6066064232275954,
-   "d_net": 0.8268657051872982,
-   "h_b2b": -1.7684655406994607,
-   "a_b2b": 2.0727049927996974,
-   "rest_diff": -0.009349399706527813
+   "intercept": 2.6066064232275976,
+   "d_net": 0.8268657051872979,
+   "h_b2b": -1.768465540699441,
+   "a_b2b": 2.072704992799672,
+   "rest_diff": -0.009349399706520413
   },
   "ratings_total": {
-   "intercept": -27.237901353352186,
-   "exp_total": 1.1268572910921693,
-   "h_b2b": -0.32960444852027215,
-   "a_b2b": 0.3357785253743935
+   "intercept": -27.2379013533521,
+   "exp_total": 1.1268572910921688,
+   "h_b2b": -0.32960444852026993,
+   "a_b2b": 0.3357785253743874
   },
   "sd_margin": 13.54,
   "sd_total": 18.03,
@@ -175,10 +175,10 @@
   "lined_games": 7899
  },
  "season": {
-  "graded": 291,
+  "graded": 293,
   "spread_all": {
-   "w": 136,
-   "l": 152,
+   "w": 137,
+   "l": 153,
    "p": 3
   },
   "spread_leans": {
@@ -187,8 +187,8 @@
    "p": 0
   },
   "total_all": {
-   "w": 140,
-   "l": 148,
+   "w": 141,
+   "l": 149,
    "p": 3
   },
   "total_leans": {
@@ -196,10 +196,10 @@
    "l": 5,
    "p": 0
   },
-  "vegas_miss_margin": 11.12,
-  "model_miss_margin": 11.13,
-  "vegas_miss_total": 14.48,
-  "model_miss_total": 14.51
+  "vegas_miss_margin": 11.07,
+  "model_miss_margin": 11.08,
+  "vegas_miss_total": 14.41,
+  "model_miss_total": 14.45
  },
  "ratings": [
   {
@@ -217,14 +217,14 @@
   {
    "team": "SA",
    "name": "San Antonio Spurs",
-   "ortg": 114.2,
-   "drtg": 106.4,
-   "net": 7.9,
+   "ortg": 114.3,
+   "drtg": 106.7,
+   "net": 7.7,
    "pace": 100.1,
-   "games": 27,
-   "wins": 21,
+   "games": 28,
+   "wins": 22,
    "losses": 6,
-   "last_game": "2026-12-13"
+   "last_game": "2026-12-15"
   },
   {
    "team": "HOU",
@@ -347,18 +347,6 @@
    "last_game": "2026-12-14"
   },
   {
-   "team": "POR",
-   "name": "Portland Trail Blazers",
-   "ortg": 110.3,
-   "drtg": 109.6,
-   "net": 0.7,
-   "pace": 101.2,
-   "games": 25,
-   "wins": 15,
-   "losses": 10,
-   "last_game": "2026-12-12"
-  },
-  {
    "team": "DAL",
    "name": "Dallas Mavericks",
    "ortg": 112.4,
@@ -383,6 +371,30 @@
    "last_game": "2026-12-14"
   },
   {
+   "team": "POR",
+   "name": "Portland Trail Blazers",
+   "ortg": 110.2,
+   "drtg": 110.0,
+   "net": 0.2,
+   "pace": 101.3,
+   "games": 26,
+   "wins": 15,
+   "losses": 11,
+   "last_game": "2026-12-15"
+  },
+  {
+   "team": "DEN",
+   "name": "Denver Nuggets",
+   "ortg": 114.7,
+   "drtg": 114.8,
+   "net": -0.0,
+   "pace": 101.3,
+   "games": 24,
+   "wins": 14,
+   "losses": 10,
+   "last_game": "2026-12-15"
+  },
+  {
    "team": "IND",
    "name": "Indiana Pacers",
    "ortg": 112.7,
@@ -393,18 +405,6 @@
    "wins": 10,
    "losses": 15,
    "last_game": "2026-12-13"
-  },
-  {
-   "team": "DEN",
-   "name": "Denver Nuggets",
-   "ortg": 114.6,
-   "drtg": 115.1,
-   "net": -0.5,
-   "pace": 101.2,
-   "games": 23,
-   "wins": 13,
-   "losses": 10,
-   "last_game": "2026-12-12"
   },
   {
    "team": "GS",
@@ -505,14 +505,14 @@
   {
    "team": "CLE",
    "name": "Cleveland Cavaliers",
-   "ortg": 111.8,
+   "ortg": 111.9,
    "drtg": 116.8,
-   "net": -5.0,
+   "net": -4.9,
    "pace": 100.6,
-   "games": 25,
+   "games": 26,
    "wins": 10,
-   "losses": 15,
-   "last_game": "2026-12-12"
+   "losses": 16,
+   "last_game": "2026-12-15"
   },
   {
    "team": "BKN",
@@ -14545,6 +14545,86 @@
    }
   },
   {
+   "game_id": 401910115,
+   "date": "2026-12-15",
+   "tip": "2026-12-16T01:00:00+00:00",
+   "home": "CLE",
+   "away": "SA",
+   "home_name": "Cleveland Cavaliers",
+   "away_name": "San Antonio Spurs",
+   "final": true,
+   "home_score": 113,
+   "away_score": 117,
+   "home_rest": 3,
+   "away_rest": 2,
+   "home_b2b": false,
+   "away_b2b": false,
+   "pulled_utc": "2026-12-15T16:15:26.149088+00:00",
+   "books": 9,
+   "ml_home": 164.0,
+   "ml_away": -193.0,
+   "home_spread": 4.5,
+   "total": 224.5,
+   "ratings_margin": -8.1,
+   "ratings_total": 226.8,
+   "proj_margin": -4.7,
+   "spread_edge": -0.2,
+   "spread_pick": "SA",
+   "home_cover": 0.494,
+   "proj_total": 224.8,
+   "total_edge": 0.3,
+   "total_pick": "over",
+   "over_chance": 0.506,
+   "spread_grade": {
+    "result": "loss",
+    "lean": false
+   },
+   "total_grade": {
+    "result": "win",
+    "lean": false
+   }
+  },
+  {
+   "game_id": 401910116,
+   "date": "2026-12-15",
+   "tip": "2026-12-16T04:00:00+00:00",
+   "home": "POR",
+   "away": "DEN",
+   "home_name": "Portland Trail Blazers",
+   "away_name": "Denver Nuggets",
+   "final": true,
+   "home_score": 111,
+   "away_score": 120,
+   "home_rest": 3,
+   "away_rest": 3,
+   "home_b2b": false,
+   "away_b2b": false,
+   "pulled_utc": "2026-12-15T16:15:26.149088+00:00",
+   "books": 9,
+   "ml_home": 110.0,
+   "ml_away": -130.0,
+   "home_spread": 2.0,
+   "total": 234.5,
+   "ratings_margin": 3.7,
+   "ratings_total": 229.1,
+   "proj_margin": -2.1,
+   "spread_edge": -0.1,
+   "spread_pick": "DEN",
+   "home_cover": 0.498,
+   "proj_total": 235.3,
+   "total_edge": 0.8,
+   "total_pick": "over",
+   "over_chance": 0.518,
+   "spread_grade": {
+    "result": "win",
+    "lean": false
+   },
+   "total_grade": {
+    "result": "loss",
+    "lean": false
+   }
+  },
+  {
    "game_id": 401910117,
    "date": "2026-12-16",
    "tip": "2026-12-17T00:00:00+00:00",
@@ -14757,16 +14837,16 @@
    "ml_away": -120.0,
    "home_spread": 1.5,
    "total": 218.5,
-   "ratings_margin": -1.6,
-   "ratings_total": 224.1,
+   "ratings_margin": -1.4,
+   "ratings_total": 224.4,
    "proj_margin": -1.5,
    "spread_edge": 0.0,
    "spread_pick": "TOR",
    "home_cover": 0.501,
-   "proj_total": 219.2,
-   "total_edge": 0.7,
+   "proj_total": 219.1,
+   "total_edge": 0.6,
    "total_pick": "over",
-   "over_chance": 0.515
+   "over_chance": 0.514
   },
   {
    "game_id": 401910124,
@@ -14981,8 +15061,8 @@
    "ml_away": null,
    "home_spread": null,
    "total": null,
-   "ratings_margin": -0.0,
-   "ratings_total": 226.7
+   "ratings_margin": 0.4,
+   "ratings_total": 226.9
   },
   {
    "game_id": 401910131,
@@ -15029,7 +15109,7 @@
    "ml_away": null,
    "home_spread": null,
    "total": null,
-   "ratings_margin": 1.6,
+   "ratings_margin": 2.0,
    "ratings_total": 230.3
   },
   {
@@ -15317,8 +15397,32 @@
    "ml_away": null,
    "home_spread": null,
    "total": null,
-   "ratings_margin": 12.1,
-   "ratings_total": 227.9
+   "ratings_margin": 12.0,
+   "ratings_total": 228.2
+  },
+  {
+   "game_id": 401910145,
+   "date": "2026-12-19",
+   "tip": "2026-12-19T23:00:00+00:00",
+   "home": "CHA",
+   "away": "POR",
+   "home_name": "Charlotte Hornets",
+   "away_name": "Portland Trail Blazers",
+   "final": false,
+   "home_score": null,
+   "away_score": null,
+   "home_rest": 1,
+   "away_rest": 2,
+   "home_b2b": true,
+   "away_b2b": false,
+   "pulled_utc": null,
+   "books": null,
+   "ml_home": null,
+   "ml_away": null,
+   "home_spread": null,
+   "total": null,
+   "ratings_margin": -1.1,
+   "ratings_total": 219.4
   }
  ]
 }
