@@ -1,7 +1,7 @@
 {
- "built_utc": "2026-12-24T02:56:04.280203+00:00",
+ "built_utc": "2026-12-24T21:59:11.987566+00:00",
  "season_label": "2026\u201327",
- "data_through": "2026-12-22",
+ "data_through": "2026-12-23",
  "latest_pull": "2026-12-24T02:55:43.097133+00:00",
  "snapshots": 60,
  "thresholds": {
@@ -10,34 +10,34 @@
  },
  "model": {
   "spread": {
-   "intercept": -0.08717264786610483,
+   "intercept": -0.0871726478661047,
    "d_net": 0.01520800202817247,
-   "h_b2b": -0.1485239471290181,
-   "a_b2b": 0.1518260536466194,
-   "rest_diff": 0.08425695974929862
+   "h_b2b": -0.14852394712901903,
+   "a_b2b": 0.1518260536466195,
+   "rest_diff": 0.08425695974929844
   },
   "total": {
-   "intercept": 46.776474813432266,
-   "exp_total": -0.05172192359634268,
-   "pace_sum": -0.18139416735880706,
-   "off_sum": -0.08540927547802718,
-   "def_sum": 0.005797029176957101,
-   "h_b2b": 0.0125737795824964,
-   "a_b2b": 0.6245876778441186,
-   "v_total": 0.08719234054756736
+   "intercept": 46.776474813423974,
+   "exp_total": -0.05172192359637893,
+   "pace_sum": -0.1813941673587661,
+   "off_sum": -0.08540927547800879,
+   "def_sum": 0.005797029176975591,
+   "h_b2b": 0.012573779582496586,
+   "a_b2b": 0.6245876778441188,
+   "v_total": 0.08719234054756715
   },
   "ratings_margin": {
-   "intercept": 2.6063395955110344,
-   "d_net": 0.8258785679542525,
-   "h_b2b": -1.7673262659372087,
-   "a_b2b": 2.072856616150894,
-   "rest_diff": -0.009214762731739828
+   "intercept": 2.606339595511038,
+   "d_net": 0.8258785679542524,
+   "h_b2b": -1.7673262659371651,
+   "a_b2b": 2.072856616150845,
+   "rest_diff": -0.009214762731724719
   },
   "ratings_total": {
    "intercept": -27.204261261724696,
    "exp_total": 1.1267145554602167,
-   "h_b2b": -0.3298467508123522,
-   "a_b2b": 0.336388681798439
+   "h_b2b": -0.32984675081234827,
+   "a_b2b": 0.3363886817984332
   },
   "sd_margin": 13.54,
   "sd_total": 18.03,
@@ -175,10 +175,10 @@
   "lined_games": 7899
  },
  "season": {
-  "graded": 330,
+  "graded": 341,
   "spread_all": {
-   "w": 154,
-   "l": 173,
+   "w": 160,
+   "l": 178,
    "p": 3
   },
   "spread_leans": {
@@ -187,380 +187,380 @@
    "p": 0
   },
   "total_all": {
-   "w": 160,
-   "l": 167,
+   "w": 164,
+   "l": 174,
    "p": 3
   },
   "total_leans": {
    "w": 2,
-   "l": 5,
+   "l": 6,
    "p": 0
   },
-  "vegas_miss_margin": 11.04,
-  "model_miss_margin": 11.05,
-  "vegas_miss_total": 14.2,
-  "model_miss_total": 14.23
+  "vegas_miss_margin": 11.24,
+  "model_miss_margin": 11.25,
+  "vegas_miss_total": 14.3,
+  "model_miss_total": 14.33
  },
  "ratings": [
   {
-   "team": "BOS",
-   "name": "Boston Celtics",
-   "ortg": 115.4,
-   "drtg": 106.6,
-   "net": 8.8,
-   "pace": 98.5,
+   "team": "HOU",
+   "name": "Houston Rockets",
+   "ortg": 118.1,
+   "drtg": 109.6,
+   "net": 8.5,
+   "pace": 99.2,
    "games": 30,
    "wins": 22,
    "losses": 8,
-   "last_game": "2026-12-20"
+   "last_game": "2026-12-23"
+  },
+  {
+   "team": "BOS",
+   "name": "Boston Celtics",
+   "ortg": 114.4,
+   "drtg": 105.9,
+   "net": 8.5,
+   "pace": 99.2,
+   "games": 31,
+   "wins": 23,
+   "losses": 8,
+   "last_game": "2026-12-23"
   },
   {
    "team": "SA",
    "name": "San Antonio Spurs",
-   "ortg": 113.7,
-   "drtg": 105.6,
-   "net": 8.1,
-   "pace": 99.9,
-   "games": 32,
-   "wins": 25,
+   "ortg": 113.0,
+   "drtg": 105.2,
+   "net": 7.8,
+   "pace": 99.5,
+   "games": 33,
+   "wins": 26,
    "losses": 7,
-   "last_game": "2026-12-21"
-  },
-  {
-   "team": "HOU",
-   "name": "Houston Rockets",
-   "ortg": 117.6,
-   "drtg": 110.3,
-   "net": 7.3,
-   "pace": 99.2,
-   "games": 29,
-   "wins": 21,
-   "losses": 8,
-   "last_game": "2026-12-20"
-  },
-  {
-   "team": "LAL",
-   "name": "Los Angeles Lakers",
-   "ortg": 115.0,
-   "drtg": 110.9,
-   "net": 4.1,
-   "pace": 100.0,
-   "games": 29,
-   "wins": 23,
-   "losses": 6,
-   "last_game": "2026-12-21"
-  },
-  {
-   "team": "MIA",
-   "name": "Miami Heat",
-   "ortg": 115.6,
-   "drtg": 111.6,
-   "net": 4.0,
-   "pace": 103.0,
-   "games": 29,
-   "wins": 20,
-   "losses": 9,
-   "last_game": "2026-12-21"
-  },
-  {
-   "team": "MIN",
-   "name": "Minnesota Timberwolves",
-   "ortg": 113.6,
-   "drtg": 110.3,
-   "net": 3.2,
-   "pace": 101.2,
-   "games": 30,
-   "wins": 20,
-   "losses": 10,
-   "last_game": "2026-12-21"
-  },
-  {
-   "team": "DET",
-   "name": "Detroit Pistons",
-   "ortg": 113.7,
-   "drtg": 110.7,
-   "net": 3.0,
-   "pace": 98.0,
-   "games": 29,
-   "wins": 17,
-   "losses": 12,
-   "last_game": "2026-12-22"
-  },
-  {
-   "team": "ORL",
-   "name": "Orlando Magic",
-   "ortg": 112.4,
-   "drtg": 109.6,
-   "net": 2.8,
-   "pace": 98.2,
-   "games": 28,
-   "wins": 15,
-   "losses": 13,
-   "last_game": "2026-12-21"
-  },
-  {
-   "team": "NY",
-   "name": "New York Knicks",
-   "ortg": 112.5,
-   "drtg": 110.1,
-   "net": 2.4,
-   "pace": 97.5,
-   "games": 29,
-   "wins": 15,
-   "losses": 14,
-   "last_game": "2026-12-21"
-  },
-  {
-   "team": "DAL",
-   "name": "Dallas Mavericks",
-   "ortg": 115.2,
-   "drtg": 113.1,
-   "net": 2.1,
-   "pace": 100.2,
-   "games": 28,
-   "wins": 17,
-   "losses": 11,
-   "last_game": "2026-12-22"
-  },
-  {
-   "team": "OKC",
-   "name": "Oklahoma City Thunder",
-   "ortg": 115.4,
-   "drtg": 113.5,
-   "net": 1.9,
-   "pace": 99.0,
-   "games": 29,
-   "wins": 15,
-   "losses": 14,
-   "last_game": "2026-12-22"
+   "last_game": "2026-12-23"
   },
   {
    "team": "MEM",
    "name": "Memphis Grizzlies",
-   "ortg": 112.2,
-   "drtg": 110.7,
-   "net": 1.5,
-   "pace": 99.7,
-   "games": 31,
-   "wins": 20,
+   "ortg": 114.2,
+   "drtg": 110.6,
+   "net": 3.6,
+   "pace": 99.5,
+   "games": 32,
+   "wins": 21,
    "losses": 11,
-   "last_game": "2026-12-21"
+   "last_game": "2026-12-23"
+  },
+  {
+   "team": "MIN",
+   "name": "Minnesota Timberwolves",
+   "ortg": 113.2,
+   "drtg": 109.6,
+   "net": 3.5,
+   "pace": 101.1,
+   "games": 31,
+   "wins": 21,
+   "losses": 10,
+   "last_game": "2026-12-23"
+  },
+  {
+   "team": "LAL",
+   "name": "Los Angeles Lakers",
+   "ortg": 114.5,
+   "drtg": 111.8,
+   "net": 2.7,
+   "pace": 100.2,
+   "games": 30,
+   "wins": 23,
+   "losses": 7,
+   "last_game": "2026-12-23"
   },
   {
    "team": "DEN",
    "name": "Denver Nuggets",
-   "ortg": 114.1,
-   "drtg": 112.9,
-   "net": 1.2,
-   "pace": 101.8,
-   "games": 27,
-   "wins": 15,
+   "ortg": 114.8,
+   "drtg": 112.5,
+   "net": 2.4,
+   "pace": 101.9,
+   "games": 28,
+   "wins": 16,
    "losses": 12,
-   "last_game": "2026-12-21"
+   "last_game": "2026-12-23"
   },
   {
    "team": "IND",
    "name": "Indiana Pacers",
-   "ortg": 114.0,
-   "drtg": 113.2,
-   "net": 0.8,
-   "pace": 100.7,
-   "games": 29,
-   "wins": 12,
+   "ortg": 114.1,
+   "drtg": 111.7,
+   "net": 2.4,
+   "pace": 100.4,
+   "games": 30,
+   "wins": 13,
    "losses": 17,
-   "last_game": "2026-12-21"
+   "last_game": "2026-12-23"
+  },
+  {
+   "team": "OKC",
+   "name": "Oklahoma City Thunder",
+   "ortg": 115.5,
+   "drtg": 113.1,
+   "net": 2.4,
+   "pace": 98.6,
+   "games": 30,
+   "wins": 16,
+   "losses": 14,
+   "last_game": "2026-12-23"
+  },
+  {
+   "team": "DAL",
+   "name": "Dallas Mavericks",
+   "ortg": 115.3,
+   "drtg": 113.0,
+   "net": 2.3,
+   "pace": 100.2,
+   "games": 29,
+   "wins": 18,
+   "losses": 11,
+   "last_game": "2026-12-23"
   },
   {
    "team": "ATL",
    "name": "Atlanta Hawks",
-   "ortg": 110.6,
-   "drtg": 109.8,
-   "net": 0.8,
-   "pace": 101.5,
-   "games": 28,
-   "wins": 17,
+   "ortg": 111.8,
+   "drtg": 109.5,
+   "net": 2.3,
+   "pace": 101.3,
+   "games": 29,
+   "wins": 18,
    "losses": 11,
-   "last_game": "2026-12-20"
+   "last_game": "2026-12-23"
   },
   {
-   "team": "PHX",
-   "name": "Phoenix Suns",
-   "ortg": 113.9,
-   "drtg": 113.6,
-   "net": 0.3,
-   "pace": 99.1,
+   "team": "MIA",
+   "name": "Miami Heat",
+   "ortg": 115.1,
+   "drtg": 113.1,
+   "net": 2.0,
+   "pace": 103.0,
+   "games": 30,
+   "wins": 20,
+   "losses": 10,
+   "last_game": "2026-12-23"
+  },
+  {
+   "team": "ORL",
+   "name": "Orlando Magic",
+   "ortg": 112.9,
+   "drtg": 111.2,
+   "net": 1.7,
+   "pace": 97.9,
    "games": 29,
    "wins": 15,
    "losses": 14,
-   "last_game": "2026-12-21"
+   "last_game": "2026-12-23"
   },
   {
-   "team": "POR",
-   "name": "Portland Trail Blazers",
-   "ortg": 109.6,
-   "drtg": 109.4,
-   "net": 0.2,
-   "pace": 101.2,
-   "games": 29,
+   "team": "NY",
+   "name": "New York Knicks",
+   "ortg": 112.6,
+   "drtg": 111.0,
+   "net": 1.5,
+   "pace": 97.6,
+   "games": 30,
+   "wins": 15,
+   "losses": 15,
+   "last_game": "2026-12-23"
+  },
+  {
+   "team": "DET",
+   "name": "Detroit Pistons",
+   "ortg": 113.2,
+   "drtg": 111.9,
+   "net": 1.3,
+   "pace": 97.9,
+   "games": 30,
    "wins": 17,
-   "losses": 12,
-   "last_game": "2026-12-21"
+   "losses": 13,
+   "last_game": "2026-12-23"
   },
   {
    "team": "CHA",
    "name": "Charlotte Hornets",
-   "ortg": 112.1,
-   "drtg": 111.9,
-   "net": 0.2,
-   "pace": 96.0,
-   "games": 28,
-   "wins": 10,
+   "ortg": 113.6,
+   "drtg": 112.5,
+   "net": 1.1,
+   "pace": 95.8,
+   "games": 29,
+   "wins": 11,
    "losses": 18,
-   "last_game": "2026-12-21"
+   "last_game": "2026-12-23"
   },
   {
-   "team": "TOR",
-   "name": "Toronto Raptors",
-   "ortg": 112.4,
-   "drtg": 113.0,
-   "net": -0.5,
-   "pace": 98.6,
-   "games": 29,
-   "wins": 12,
-   "losses": 17,
-   "last_game": "2026-12-22"
-  },
-  {
-   "team": "GS",
-   "name": "Golden State Warriors",
-   "ortg": 113.2,
-   "drtg": 114.6,
-   "net": -1.5,
-   "pace": 100.1,
-   "games": 29,
-   "wins": 15,
-   "losses": 14,
-   "last_game": "2026-12-22"
+   "team": "POR",
+   "name": "Portland Trail Blazers",
+   "ortg": 108.8,
+   "drtg": 108.7,
+   "net": 0.0,
+   "pace": 101.7,
+   "games": 30,
+   "wins": 17,
+   "losses": 13,
+   "last_game": "2026-12-23"
   },
   {
    "team": "CHI",
    "name": "Chicago Bulls",
-   "ortg": 111.9,
-   "drtg": 114.5,
-   "net": -2.6,
+   "ortg": 113.3,
+   "drtg": 114.0,
+   "net": -0.6,
    "pace": 102.7,
-   "games": 29,
-   "wins": 12,
+   "games": 30,
+   "wins": 13,
    "losses": 17,
-   "last_game": "2026-12-21"
+   "last_game": "2026-12-23"
+  },
+  {
+   "team": "PHX",
+   "name": "Phoenix Suns",
+   "ortg": 112.3,
+   "drtg": 113.7,
+   "net": -1.4,
+   "pace": 98.9,
+   "games": 30,
+   "wins": 15,
+   "losses": 15,
+   "last_game": "2026-12-23"
+  },
+  {
+   "team": "GS",
+   "name": "Golden State Warriors",
+   "ortg": 112.9,
+   "drtg": 114.6,
+   "net": -1.7,
+   "pace": 100.2,
+   "games": 30,
+   "wins": 15,
+   "losses": 15,
+   "last_game": "2026-12-23"
   },
   {
    "team": "CLE",
    "name": "Cleveland Cavaliers",
-   "ortg": 113.5,
-   "drtg": 116.4,
-   "net": -2.9,
-   "pace": 99.8,
-   "games": 30,
-   "wins": 13,
+   "ortg": 114.2,
+   "drtg": 116.2,
+   "net": -2.0,
+   "pace": 99.7,
+   "games": 31,
+   "wins": 14,
    "losses": 17,
-   "last_game": "2026-12-21"
+   "last_game": "2026-12-23"
+  },
+  {
+   "team": "TOR",
+   "name": "Toronto Raptors",
+   "ortg": 112.3,
+   "drtg": 115.0,
+   "net": -2.7,
+   "pace": 98.4,
+   "games": 30,
+   "wins": 12,
+   "losses": 18,
+   "last_game": "2026-12-23"
   },
   {
    "team": "BKN",
    "name": "Brooklyn Nets",
-   "ortg": 110.4,
-   "drtg": 114.0,
+   "ortg": 109.7,
+   "drtg": 113.3,
    "net": -3.6,
-   "pace": 99.3,
-   "games": 29,
+   "pace": 98.9,
+   "games": 30,
    "wins": 11,
-   "losses": 18,
-   "last_game": "2026-12-21"
-  },
-  {
-   "team": "PHI",
-   "name": "Philadelphia 76ers",
-   "ortg": 111.0,
-   "drtg": 115.1,
-   "net": -4.1,
-   "pace": 98.1,
-   "games": 29,
-   "wins": 19,
-   "losses": 10,
-   "last_game": "2026-12-21"
-  },
-  {
-   "team": "NO",
-   "name": "New Orleans Pelicans",
-   "ortg": 108.4,
-   "drtg": 114.0,
-   "net": -5.5,
-   "pace": 102.7,
-   "games": 31,
-   "wins": 8,
-   "losses": 23,
-   "last_game": "2026-12-21"
+   "losses": 19,
+   "last_game": "2026-12-23"
   },
   {
    "team": "UTAH",
    "name": "Utah Jazz",
-   "ortg": 109.9,
-   "drtg": 116.0,
-   "net": -6.1,
-   "pace": 103.0,
-   "games": 30,
-   "wins": 7,
+   "ortg": 110.9,
+   "drtg": 115.9,
+   "net": -5.0,
+   "pace": 102.8,
+   "games": 31,
+   "wins": 8,
    "losses": 23,
-   "last_game": "2026-12-20"
+   "last_game": "2026-12-23"
   },
   {
-   "team": "WSH",
-   "name": "Washington Wizards",
-   "ortg": 108.8,
-   "drtg": 115.3,
-   "net": -6.5,
-   "pace": 100.0,
+   "team": "PHI",
+   "name": "Philadelphia 76ers",
+   "ortg": 110.3,
+   "drtg": 115.7,
+   "net": -5.4,
+   "pace": 98.2,
    "games": 30,
-   "wins": 11,
-   "losses": 19,
-   "last_game": "2026-12-22"
+   "wins": 19,
+   "losses": 11,
+   "last_game": "2026-12-23"
+  },
+  {
+   "team": "NO",
+   "name": "New Orleans Pelicans",
+   "ortg": 108.3,
+   "drtg": 114.2,
+   "net": -5.8,
+   "pace": 102.1,
+   "games": 32,
+   "wins": 8,
+   "losses": 24,
+   "last_game": "2026-12-23"
   },
   {
    "team": "LAC",
    "name": "LA Clippers",
-   "ortg": 107.6,
-   "drtg": 114.7,
-   "net": -7.2,
+   "ortg": 107.9,
+   "drtg": 114.4,
+   "net": -6.5,
    "pace": 100.7,
-   "games": 28,
-   "wins": 5,
+   "games": 29,
+   "wins": 6,
    "losses": 23,
-   "last_game": "2026-12-21"
+   "last_game": "2026-12-23"
+  },
+  {
+   "team": "WSH",
+   "name": "Washington Wizards",
+   "ortg": 109.1,
+   "drtg": 115.9,
+   "net": -6.8,
+   "pace": 99.9,
+   "games": 31,
+   "wins": 11,
+   "losses": 20,
+   "last_game": "2026-12-23"
   },
   {
    "team": "MIL",
    "name": "Milwaukee Bucks",
-   "ortg": 109.0,
-   "drtg": 119.0,
-   "net": -10.0,
-   "pace": 100.5,
-   "games": 31,
+   "ortg": 108.4,
+   "drtg": 118.3,
+   "net": -9.9,
+   "pace": 100.4,
+   "games": 32,
    "wins": 5,
-   "losses": 26,
-   "last_game": "2026-12-21"
+   "losses": 27,
+   "last_game": "2026-12-23"
   },
   {
    "team": "SAC",
    "name": "Sacramento Kings",
-   "ortg": 106.7,
-   "drtg": 117.1,
-   "net": -10.4,
-   "pace": 100.8,
-   "games": 28,
+   "ortg": 107.0,
+   "drtg": 117.2,
+   "net": -10.2,
+   "pace": 100.7,
+   "games": 29,
    "wins": 4,
-   "losses": 24,
-   "last_game": "2026-12-21"
+   "losses": 25,
+   "last_game": "2026-12-23"
   }
  ],
  "games": [
@@ -16580,9 +16580,9 @@
    "away": "DET",
    "home_name": "Atlanta Hawks",
    "away_name": "Detroit Pistons",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 129,
+   "away_score": 102,
    "home_rest": 3,
    "away_rest": 1,
    "home_b2b": false,
@@ -16594,7 +16594,9 @@
    "home_spread": null,
    "total": null,
    "ratings_margin": 2.8,
-   "ratings_total": 223.0
+   "ratings_total": 223.0,
+   "spread_grade": null,
+   "total_grade": null
   },
   {
    "game_id": 401910173,
@@ -16604,9 +16606,9 @@
    "away": "CHA",
    "home_name": "Orlando Magic",
    "away_name": "Charlotte Hornets",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 114,
+   "away_score": 129,
    "home_rest": 2,
    "away_rest": 2,
    "home_b2b": false,
@@ -16626,7 +16628,15 @@
    "proj_total": 208.1,
    "total_edge": 0.6,
    "total_pick": "over",
-   "over_chance": 0.512
+   "over_chance": 0.512,
+   "spread_grade": {
+    "result": "win",
+    "lean": false
+   },
+   "total_grade": {
+    "result": "win",
+    "lean": false
+   }
   },
   {
    "game_id": 401910174,
@@ -16636,9 +16646,9 @@
    "away": "CLE",
    "home_name": "Washington Wizards",
    "away_name": "Cleveland Cavaliers",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 112,
+   "away_score": 125,
    "home_rest": 1,
    "away_rest": 2,
    "home_b2b": true,
@@ -16650,7 +16660,9 @@
    "home_spread": null,
    "total": null,
    "ratings_margin": -2.1,
-   "ratings_total": 227.9
+   "ratings_total": 227.9,
+   "spread_grade": null,
+   "total_grade": null
   },
   {
    "game_id": 401910175,
@@ -16660,9 +16672,9 @@
    "away": "POR",
    "home_name": "Boston Celtics",
    "away_name": "Portland Trail Blazers",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 107,
+   "away_score": 104,
    "home_rest": 3,
    "away_rest": 2,
    "home_b2b": false,
@@ -16682,7 +16694,15 @@
    "proj_total": 218.2,
    "total_edge": 0.2,
    "total_pick": "over",
-   "over_chance": 0.505
+   "over_chance": 0.505,
+   "spread_grade": {
+    "result": "loss",
+    "lean": false
+   },
+   "total_grade": {
+    "result": "loss",
+    "lean": false
+   }
   },
   {
    "game_id": 401910176,
@@ -16692,9 +16712,9 @@
    "away": "SA",
    "home_name": "Brooklyn Nets",
    "away_name": "San Antonio Spurs",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 90,
+   "away_score": 94,
    "home_rest": 2,
    "away_rest": 2,
    "home_b2b": false,
@@ -16714,7 +16734,15 @@
    "proj_total": 216.2,
    "total_edge": 0.2,
    "total_pick": "over",
-   "over_chance": 0.504
+   "over_chance": 0.504,
+   "spread_grade": {
+    "result": "loss",
+    "lean": false
+   },
+   "total_grade": {
+    "result": "loss",
+    "lean": false
+   }
   },
   {
    "game_id": 401910177,
@@ -16724,9 +16752,9 @@
    "away": "CHI",
    "home_name": "Miami Heat",
    "away_name": "Chicago Bulls",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 110,
+   "away_score": 143,
    "home_rest": 2,
    "away_rest": 2,
    "home_b2b": false,
@@ -16746,7 +16774,15 @@
    "proj_total": 237.5,
    "total_edge": -0.0,
    "total_pick": "under",
-   "over_chance": 0.5
+   "over_chance": 0.5,
+   "spread_grade": {
+    "result": "loss",
+    "lean": false
+   },
+   "total_grade": {
+    "result": "loss",
+    "lean": false
+   }
   },
   {
    "game_id": 401910178,
@@ -16756,9 +16792,9 @@
    "away": "UTAH",
    "home_name": "New York Knicks",
    "away_name": "Utah Jazz",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 114,
+   "away_score": 127,
    "home_rest": 2,
    "away_rest": 3,
    "home_b2b": false,
@@ -16778,7 +16814,15 @@
    "proj_total": 224.1,
    "total_edge": 0.6,
    "total_pick": "over",
-   "over_chance": 0.513
+   "over_chance": 0.513,
+   "spread_grade": {
+    "result": "win",
+    "lean": false
+   },
+   "total_grade": {
+    "result": "win",
+    "lean": false
+   }
   },
   {
    "game_id": 401910179,
@@ -16788,9 +16832,9 @@
    "away": "HOU",
    "home_name": "Philadelphia 76ers",
    "away_name": "Houston Rockets",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 97,
+   "away_score": 124,
    "home_rest": 2,
    "away_rest": 3,
    "home_b2b": false,
@@ -16810,7 +16854,15 @@
    "proj_total": 225.8,
    "total_edge": 0.8,
    "total_pick": "over",
-   "over_chance": 0.518
+   "over_chance": 0.518,
+   "spread_grade": {
+    "result": "win",
+    "lean": false
+   },
+   "total_grade": {
+    "result": "loss",
+    "lean": false
+   }
   },
   {
    "game_id": 401910180,
@@ -16820,9 +16872,9 @@
    "away": "TOR",
    "home_name": "Memphis Grizzlies",
    "away_name": "Toronto Raptors",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 141,
+   "away_score": 104,
    "home_rest": 2,
    "away_rest": 1,
    "home_b2b": false,
@@ -16834,7 +16886,9 @@
    "home_spread": null,
    "total": null,
    "ratings_margin": 6.3,
-   "ratings_total": 223.6
+   "ratings_total": 223.6,
+   "spread_grade": null,
+   "total_grade": null
   },
   {
    "game_id": 401910181,
@@ -16844,9 +16898,9 @@
    "away": "MIN",
    "home_name": "Milwaukee Bucks",
    "away_name": "Minnesota Timberwolves",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 96,
+   "away_score": 104,
    "home_rest": 2,
    "away_rest": 2,
    "home_b2b": false,
@@ -16866,7 +16920,15 @@
    "proj_total": 230.2,
    "total_edge": 0.7,
    "total_pick": "over",
-   "over_chance": 0.516
+   "over_chance": 0.516,
+   "spread_grade": {
+    "result": "loss",
+    "lean": false
+   },
+   "total_grade": {
+    "result": "loss",
+    "lean": false
+   }
   },
   {
    "game_id": 401910182,
@@ -16876,9 +16938,9 @@
    "away": "OKC",
    "home_name": "New Orleans Pelicans",
    "away_name": "Oklahoma City Thunder",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 98,
+   "away_score": 108,
    "home_rest": 2,
    "away_rest": 1,
    "home_b2b": false,
@@ -16890,7 +16952,9 @@
    "home_spread": null,
    "total": null,
    "ratings_margin": -1.5,
-   "ratings_total": 229.6
+   "ratings_total": 229.6,
+   "spread_grade": null,
+   "total_grade": null
   },
   {
    "game_id": 401910183,
@@ -16900,9 +16964,9 @@
    "away": "IND",
    "home_name": "Phoenix Suns",
    "away_name": "Indiana Pacers",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 82,
+   "away_score": 111,
    "home_rest": 2,
    "away_rest": 2,
    "home_b2b": false,
@@ -16922,7 +16986,15 @@
    "proj_total": 224.7,
    "total_edge": 0.2,
    "total_pick": "over",
-   "over_chance": 0.505
+   "over_chance": 0.505,
+   "spread_grade": {
+    "result": "win",
+    "lean": false
+   },
+   "total_grade": {
+    "result": "loss",
+    "lean": false
+   }
   },
   {
    "game_id": 401910184,
@@ -16932,9 +17004,9 @@
    "away": "DEN",
    "home_name": "Los Angeles Lakers",
    "away_name": "Denver Nuggets",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 110,
+   "away_score": 132,
    "home_rest": 2,
    "away_rest": 2,
    "home_b2b": false,
@@ -16954,7 +17026,15 @@
    "proj_total": 232.9,
    "total_edge": 0.4,
    "total_pick": "over",
-   "over_chance": 0.508
+   "over_chance": 0.508,
+   "spread_grade": {
+    "result": "win",
+    "lean": false
+   },
+   "total_grade": {
+    "result": "win",
+    "lean": false
+   }
   },
   {
    "game_id": 401910185,
@@ -16964,9 +17044,9 @@
    "away": "DAL",
    "home_name": "Sacramento Kings",
    "away_name": "Dallas Mavericks",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 111,
+   "away_score": 117,
    "home_rest": 2,
    "away_rest": 1,
    "home_b2b": false,
@@ -16986,7 +17066,15 @@
    "proj_total": 228.9,
    "total_edge": 1.4,
    "total_pick": "over",
-   "over_chance": 0.531
+   "over_chance": 0.531,
+   "spread_grade": {
+    "result": "loss",
+    "lean": false
+   },
+   "total_grade": {
+    "result": "win",
+    "lean": false
+   }
   },
   {
    "game_id": 401910186,
@@ -16996,9 +17084,9 @@
    "away": "GS",
    "home_name": "LA Clippers",
    "away_name": "Golden State Warriors",
-   "final": false,
-   "home_score": null,
-   "away_score": null,
+   "final": true,
+   "home_score": 114,
+   "away_score": 109,
    "home_rest": 2,
    "away_rest": 1,
    "home_b2b": false,
@@ -17018,7 +17106,15 @@
    "proj_total": 231.3,
    "total_edge": 1.8,
    "total_pick": "over",
-   "over_chance": 0.539
+   "over_chance": 0.539,
+   "spread_grade": {
+    "result": "win",
+    "lean": false
+   },
+   "total_grade": {
+    "result": "loss",
+    "lean": true
+   }
   },
   {
    "game_id": 401909097,
@@ -17041,16 +17137,16 @@
    "ml_away": -160.0,
    "home_spread": 3.5,
    "total": 214.5,
-   "ratings_margin": -2.1,
-   "ratings_total": 218.5,
+   "ratings_margin": -2.6,
+   "ratings_total": 218.1,
    "proj_margin": -3.7,
    "spread_edge": -0.2,
    "spread_pick": "SA",
    "home_cover": 0.495,
-   "proj_total": 214.8,
-   "total_edge": 0.3,
+   "proj_total": 214.9,
+   "total_edge": 0.4,
    "total_pick": "over",
-   "over_chance": 0.507
+   "over_chance": 0.51
   },
   {
    "game_id": 401909098,
@@ -17073,11 +17169,11 @@
    "ml_away": 191.0,
    "home_spread": -6.5,
    "total": 227.5,
-   "ratings_margin": 6.6,
-   "ratings_total": 227.8,
+   "ratings_margin": 8.0,
+   "ratings_total": 228.2,
    "proj_margin": 6.5,
-   "spread_edge": -0.0,
-   "spread_pick": "MIA",
+   "spread_edge": 0.0,
+   "spread_pick": "BOS",
    "home_cover": 0.5,
    "proj_total": 227.4,
    "total_edge": -0.1,
@@ -17105,8 +17201,8 @@
    "ml_away": 235.0,
    "home_spread": -7.5,
    "total": 227.0,
-   "ratings_margin": 9.4,
-   "ratings_total": 225.0,
+   "ratings_margin": 9.3,
+   "ratings_total": 225.5,
    "proj_margin": 7.5,
    "spread_edge": 0.0,
    "spread_pick": "LAL",
@@ -17114,7 +17210,7 @@
    "proj_total": 228.1,
    "total_edge": 1.1,
    "total_pick": "over",
-   "over_chance": 0.523
+   "over_chance": 0.524
   },
   {
    "game_id": 401909100,
@@ -17137,16 +17233,16 @@
    "ml_away": 140.0,
    "home_spread": -4.5,
    "total": 226.5,
-   "ratings_margin": 3.7,
-   "ratings_total": 228.3,
+   "ratings_margin": 3.5,
+   "ratings_total": 226.7,
    "proj_margin": 4.4,
    "spread_edge": -0.1,
    "spread_pick": "OKC",
    "home_cover": 0.498,
-   "proj_total": 226.7,
-   "total_edge": 0.2,
+   "proj_total": 226.9,
+   "total_edge": 0.4,
    "total_pick": "over",
-   "over_chance": 0.505
+   "over_chance": 0.509
   },
   {
    "game_id": 401909101,
@@ -17169,16 +17265,16 @@
    "ml_away": -115.0,
    "home_spread": 1.5,
    "total": 235.5,
-   "ratings_margin": 0.4,
-   "ratings_total": 231.5,
+   "ratings_margin": -0.7,
+   "ratings_total": 231.7,
    "proj_margin": -1.6,
    "spread_edge": -0.1,
    "spread_pick": "DEN",
    "home_cover": 0.496,
-   "proj_total": 236.2,
-   "total_edge": 0.7,
+   "proj_total": 236.1,
+   "total_edge": 0.6,
    "total_pick": "over",
-   "over_chance": 0.516
+   "over_chance": 0.514
   },
   {
    "game_id": 401910187,
@@ -17201,8 +17297,8 @@
    "ml_away": null,
    "home_spread": null,
    "total": null,
-   "ratings_margin": -2.9,
-   "ratings_total": 223.8
+   "ratings_margin": -3.1,
+   "ratings_total": 224.0
   },
   {
    "game_id": 401910188,
@@ -17225,8 +17321,8 @@
    "ml_away": null,
    "home_spread": null,
    "total": null,
-   "ratings_margin": 3.1,
-   "ratings_total": 220.0
+   "ratings_margin": 3.6,
+   "ratings_total": 221.2
   },
   {
    "game_id": 401910189,
@@ -17249,8 +17345,8 @@
    "ml_away": null,
    "home_spread": null,
    "total": null,
-   "ratings_margin": -3.0,
-   "ratings_total": 232.7
+   "ratings_margin": -3.5,
+   "ratings_total": 231.8
   },
   {
    "game_id": 401910190,
@@ -17273,8 +17369,8 @@
    "ml_away": null,
    "home_spread": null,
    "total": null,
-   "ratings_margin": 4.2,
-   "ratings_total": 227.0
+   "ratings_margin": 4.5,
+   "ratings_total": 225.0
   },
   {
    "game_id": 401910191,
@@ -17297,8 +17393,8 @@
    "ml_away": null,
    "home_spread": null,
    "total": null,
-   "ratings_margin": 5.4,
-   "ratings_total": 220.8
+   "ratings_margin": 6.3,
+   "ratings_total": 222.4
   },
   {
    "game_id": 401910192,
@@ -17321,8 +17417,8 @@
    "ml_away": null,
    "home_spread": null,
    "total": null,
-   "ratings_margin": -2.0,
-   "ratings_total": 227.6
+   "ratings_margin": 1.0,
+   "ratings_total": 228.6
   },
   {
    "game_id": 401910193,
@@ -17345,8 +17441,56 @@
    "ml_away": null,
    "home_spread": null,
    "total": null,
-   "ratings_margin": 4.0,
-   "ratings_total": 228.7
+   "ratings_margin": 5.7,
+   "ratings_total": 227.6
+  },
+  {
+   "game_id": 401910194,
+   "date": "2026-12-26",
+   "tip": "2026-12-27T03:30:00+00:00",
+   "home": "LAC",
+   "away": "MEM",
+   "home_name": "LA Clippers",
+   "away_name": "Memphis Grizzlies",
+   "final": false,
+   "home_score": null,
+   "away_score": null,
+   "home_rest": 3,
+   "away_rest": 3,
+   "home_b2b": false,
+   "away_b2b": false,
+   "pulled_utc": null,
+   "books": null,
+   "ml_home": null,
+   "ml_away": null,
+   "home_spread": null,
+   "total": null,
+   "ratings_margin": -5.7,
+   "ratings_total": 224.9
+  },
+  {
+   "game_id": 401910195,
+   "date": "2026-12-27",
+   "tip": "2026-12-27T20:30:00+00:00",
+   "home": "HOU",
+   "away": "OKC",
+   "home_name": "Houston Rockets",
+   "away_name": "Oklahoma City Thunder",
+   "final": false,
+   "home_score": null,
+   "away_score": null,
+   "home_rest": 4,
+   "away_rest": 2,
+   "home_b2b": false,
+   "away_b2b": false,
+   "pulled_utc": null,
+   "books": null,
+   "ml_home": null,
+   "ml_away": null,
+   "home_spread": null,
+   "total": null,
+   "ratings_margin": 7.6,
+   "ratings_total": 227.1
   }
  ]
 }
